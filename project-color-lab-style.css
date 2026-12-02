@@ -1,0 +1,48 @@
+/* Color Lab. Shares tokens and components with asset-common.css */
+.status-dot { width: 8px; height: 8px; border-radius: var(--r-full); background: var(--success); }
+.pill { color: var(--text); }
+.lab-hero { padding: var(--s-900) 0 var(--s-500); }
+.lab-hero .container { display: grid; justify-items: start; gap: var(--s-300); }
+.lab-title, .lab-lead { max-width: 680px; }
+.lab-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: var(--s-200); align-items: start; }
+.controls .field:last-of-type { margin-bottom: var(--s-200); }
+.color-row { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--s-100); }
+.color-row input[type="color"] { width: 56px; height: 100%; min-height: 48px; padding: var(--s-25); cursor: pointer; }
+.color-row input.mono { text-transform: uppercase; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-100); }
+.result { display: grid; gap: var(--s-200); }
+.ratio-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s-400); align-items: center; }
+.ratio { font-size: 3rem; line-height: 4rem; font-weight: 500; direction: ltr; text-align: right; }
+.checks { display: grid; gap: var(--s-75); }
+.check { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: var(--s-200); padding: var(--s-75) var(--s-100); background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-full); }
+.badge { min-width: 56px; text-align: center; padding: var(--s-25) var(--s-100); border-radius: var(--r-full); background: var(--surface-3); }
+.check.pass .badge { background: var(--success); color: #fff; }
+.check.fail .badge { background: var(--danger); color: #fff; }
+.sample { --sample-fg: #49bef2; --sample-bg: #181818; display: grid; justify-items: start; gap: var(--s-100); padding: var(--s-500) var(--s-400); background: var(--sample-bg); color: var(--sample-fg); border: 1px solid var(--line); border-radius: var(--r-3xl); transition: background-color 300ms var(--ease), color 300ms var(--ease); }
+.sample p { max-width: 520px; }
+.sample-button { padding: var(--s-75) var(--s-100); border: 1px solid var(--sample-fg); border-radius: var(--r-full); font-weight: 600; }
+.palette .section-head { margin-bottom: var(--s-400); }
+.swatches { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: var(--s-75); }
+.swatch { width: 100%; min-height: 120px; display: flex; align-items: flex-end; justify-content: flex-start; padding: var(--s-100); border: 1px solid var(--line); border-radius: var(--r-2xl); cursor: pointer; font-family: var(--mono); font-size: 0.75rem; line-height: 1.25rem; font-weight: 500; text-transform: uppercase; direction: ltr; transition: transform 500ms var(--ease); }
+.swatch:hover { transform: translateY(-4px); }
+.swatch:active { transform: scale(0.98); }
+.palette-actions { display: flex; align-items: center; gap: var(--s-200); flex-wrap: wrap; margin-top: var(--s-300); }
+.palette-actions .form-status { margin: 0; }
+.about-lab { padding-top: 0; }
+.about-card { display: flex; gap: var(--s-200); align-items: flex-start; }
+.about-card p { margin-top: var(--s-75); max-width: 680px; }
+@media (max-width: 960px) {
+  .lab-grid { grid-template-columns: 1fr; }
+  .swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .lab-hero { padding-bottom: var(--s-300); }
+  .ratio-card { grid-template-columns: 1fr; gap: var(--s-200); }
+  .ratio { font-size: 2.25rem; line-height: 3.25rem; }
+  .check { grid-template-columns: 1fr auto; }
+  .check .caption-2 { display: none; }
+  .sample { padding: var(--s-300) var(--s-200); }
+  .actions { grid-template-columns: 1fr; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .swatch:hover { transform: none; } }

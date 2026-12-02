@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8"><script>try{const savedTheme=localStorage.getItem('mahmoud-portfolio-theme');if(savedTheme==='dark'||savedTheme==='light')document.documentElement.dataset.theme=savedTheme;}catch{}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#f6f8fa">
+  <meta name="description" content="نقطة بيع لإدارة المنتجات والطلبات وحساب الضريبة والخصم وطباعة إيصال البيع.">
+  <title>سند POS — نقطة بيع</title>
+  <link rel="icon" href="asset-logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="asset-common.css"><link rel="stylesheet" href="project-sond-pos-style.css"><link rel="stylesheet" href="asset-project-shell.css">
+  <script src="asset-common.js" defer></script><script src="project-sond-pos-app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link body-5" href="#main">انتقل إلى المحتوى</a>
+<header class="nav project-nav">
+  <a class="nav-brand body-4" href="index.html#projects" aria-label="العودة إلى مشاريع محمود هشام">
+    <img src="asset-logo.png" alt="شعار MHL" width="32" height="32">
+    <span>سند POS</span>
+  </a>
+  <a class="button button-secondary button-sm" href="index.html#projects">كل المشاريع <span aria-hidden="true">↗</span></a>
+  
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="تفعيل الوضع الداكن" aria-pressed="false" title="تفعيل الوضع الداكن"><svg class="icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 15.6A8.7 8.7 0 0 1 8.4 3.8 8.9 8.9 0 1 0 20.2 15.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+</header>
+  <main id="main" class="workspace">
+    <section class="sales-area" aria-labelledby="pageTitle">
+      <div class="page-heading"><div><p class="eyebrow">إدارة المبيعات</p><h1 id="pageTitle">اختار المنتجات</h1></div><span class="demo-badge"><span></span> جاهز للبيع</span></div>
+      <div class="sales-overview"><article><span>طلبات النهارده</span><strong id="todayOrders">٠</strong></article><article><span>إجمالي المبيعات</span><strong id="todayRevenue">٠ ج.م</strong></article><p>كل طلب جديد بيتسجل تلقائيًا في ملخص الوردية.</p></div>
+      <div class="catalog-controls"><label class="product-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.7"/><path d="m13 13 4 4"/></svg><span class="visually-hidden">ابحث عن منتج</span><input id="productSearch" type="search" placeholder="دور باسم المنتج..." autocomplete="off"></label><div class="category-tabs" role="group" aria-label="تصنيف المنتجات"><button class="category-tab selected" type="button" data-category="all" aria-pressed="true">الكل</button><button class="category-tab" type="button" data-category="drinks" aria-pressed="false">مشروبات</button><button class="category-tab" type="button" data-category="food" aria-pressed="false">مخبوزات</button><button class="category-tab" type="button" data-category="other" aria-pressed="false">متنوع</button></div></div>
+      <div class="product-grid" id="productGrid" aria-live="polite">
+        <article class="product-card" data-category="drinks" data-name="قهوة اليوم"><div class="product-art art-coffee"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 18h22v13a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8zM33 21h4a5 5 0 0 1 0 10h-4M17 10c-2 2 2 3 0 6M25 10c-2 2 2 3 0 6"/></svg></div><div class="product-info"><div><h2>قهوة اليوم</h2><p>مشروبات ساخنة</p></div><span class="price" data-price="55">٥٥ ج.م</span></div><button class="add-product" type="button" data-id="coffee" data-name="قهوة اليوم" data-price="55">أضف للسلة <span aria-hidden="true">+</span></button></article>
+        <article class="product-card" data-category="drinks" data-name="لاتيه"><div class="product-art art-latte"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 18h22v13a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8zM33 21h4a5 5 0 0 1 0 10h-4M16 14l3-4 4 4 4-4 3 4"/></svg></div><div class="product-info"><div><h2>لاتيه</h2><p>مشروبات ساخنة</p></div><span class="price" data-price="75">٧٥ ج.م</span></div><button class="add-product" type="button" data-id="latte" data-name="لاتيه" data-price="75">أضف للسلة <span aria-hidden="true">+</span></button></article>
+        <article class="product-card" data-category="drinks" data-name="عصير برتقال"><div class="product-art art-juice"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 14h20l-2 27H16zM18 14l-2-5M25 14V7M32 14l3-5M21 21h10M24 3c3 2 3 4 1 6"/></svg></div><div class="product-info"><div><h2>عصير برتقال</h2><p>مشروبات باردة</p></div><span class="price" data-price="65">٦٥ ج.م</span></div><button class="add-product" type="button" data-id="juice" data-name="عصير برتقال" data-price="65">أضف للسلة <span aria-hidden="true">+</span></button></article>
+        <article class="product-card" data-category="food" data-name="كرواسون زبدة"><div class="product-art art-croissant"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 29c4-11 9-17 15-17s11 6 15 17c-3 6-8 10-15 10S12 35 9 29zM13 28l7 9M21 17l1 19M29 18l-2 18M35 26l-7 11"/></svg></div><div class="product-info"><div><h2>كرواسون زبدة</h2><p>مخبوزات طازة</p></div><span class="price" data-price="48">٤٨ ج.م</span></div><button class="add-product" type="button" data-id="croissant" data-name="كرواسون زبدة" data-price="48">أضف للسلة <span aria-hidden="true">+</span></button></article>
+        <article class="product-card" data-category="food" data-name="كوكيز شوكولاتة"><div class="product-art art-cookie"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M39 25a15 15 0 1 1-16-16 10 10 0 0 0 16 16zM15 20h.1M25 31h.1M31 18h.1M19 31h.1M27 23h.1"/></svg></div><div class="product-info"><div><h2>كوكيز شوكولاتة</h2><p>مخبوزات طازة</p></div><span class="price" data-price="42">٤٢ ج.م</span></div><button class="add-product" type="button" data-id="cookie" data-name="كوكيز شوكولاتة" data-price="42">أضف للسلة <span aria-hidden="true">+</span></button></article>
+        <article class="product-card" data-category="other" data-name="زجاجة مياه"><div class="product-art art-water"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 8h10v5l3 4v22H16V17l3-4zM19 13h10M17 25h14M22 30h4"/></svg></div><div class="product-info"><div><h2>زجاجة مياه</h2><p>منتجات متنوعة</p></div><span class="price" data-price="18">١٨ ج.م</span></div><button class="add-product" type="button" data-id="water" data-name="زجاجة مياه" data-price="18">أضف للسلة <span aria-hidden="true">+</span></button></article>
+      </div>
+      <p class="no-products" id="noProducts" hidden>مفيش منتجات مطابقة. جرّب كلمة تانية.</p>
+    </section>
+    <aside class="cart-panel" aria-labelledby="cartTitle">
+      <div class="cart-heading"><div><p class="eyebrow">ملخص الطلب</p><h2 id="cartTitle">السلة <span id="cartCount">٠</span></h2></div><button class="clear-cart" id="clearCart" type="button" disabled>فضّي السلة</button></div>
+      <label class="customer-field">اسم العميل <input id="customerName" type="text" placeholder="عميل نقدي" maxlength="60"></label>
+      <div class="cart-lines" id="cartLines" aria-live="polite"></div>
+      <div class="cart-summary">
+        <div><span>المجموع الفرعي</span><strong id="subtotal">٠ ج.م</strong></div>
+        <label class="discount-row"><span>الخصم</span><select id="discountRate"><option value="0">بدون خصم</option><option value="5">٥٪</option><option value="10">١٠٪</option><option value="15">١٥٪</option></select><strong id="discountValue">٠ ج.م</strong></label>
+        <div><span>ضريبة القيمة المضافة (١٤٪)</span><strong id="taxValue">٠ ج.م</strong></div>
+        <div class="total-row"><span>الإجمالي</span><strong id="total">٠ ج.م</strong></div>
+        <button class="checkout-button" id="checkout" type="button" disabled>تسجيل البيع <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg></button>
+        <p class="checkout-note" id="checkoutNote">راجع الأصناف والخصم قبل تسجيل البيع.</p>
+      </div>
+    </aside>
+  </main>
+  <footer class="footer">
+  <div class="container footer-inner">
+    <a class="footer-brand body-4" href="index.html#projects"><img src="asset-logo.png" alt="" width="32" height="32"><span>محمود هشام</span></a>
+    <a class="body-5" href="index.html#projects">كل المشاريع <span aria-hidden="true">↗</span></a>
+    <span class="copy caption-2">سند POS</span>
+  </div>
+</footer>
+  <dialog class="receipt-dialog" id="receiptDialog" aria-labelledby="receiptTitle">
+    <div class="receipt-head"><div><p class="eyebrow">إيصال البيع</p><h2 id="receiptTitle">تم تسجيل الطلب</h2></div><form method="dialog"><button class="dialog-close" aria-label="إغلاق">×</button></form></div>
+    <p class="receipt-number">رقم الطلب <strong id="orderNumber"></strong></p>
+    <div id="receiptContent"></div>
+    <div class="receipt-actions"><button class="checkout-button" id="printReceipt" type="button">طباعة الإيصال</button><form method="dialog"><button class="receipt-done">تم</button></form></div>
+  </dialog>
+</body>
+</html>
+

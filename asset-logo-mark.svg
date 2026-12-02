@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+  <title id="title">زاوية — محمود هشام</title>
+  <desc id="desc">علامة مرآة جانبية بداخلها حرف M ومسار صاعد ينتهي بنقطة نحاسية؛ تمثل رؤية الفكرة وتحويلها إلى واجهة.</desc>
+  <path d="M29 6h39c14 0 23 8 25 23l5 28c2 15-6 25-21 25H38c-12 0-20-7-23-18L8 41C5 22 13 6 29 6Z" fill="#20231f"/>
+  <path d="M29 14h38c9 0 15 6 17 17l5 27c1 9-4 16-14 16H39c-8 0-14-5-16-13l-7-22c-4-15 1-25 13-25Z" fill="#f2efe7"/>
+  <path d="M29 62V36l15 17 15-21v30" fill="none" stroke="#20231f" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="m59 62 11-12h10" fill="none" stroke="#d57946" stroke-width="4.5" stroke-linecap="square"/>
+  <circle cx="82" cy="50" r="4" fill="#d57946"/>
+  <path d="m37 82-9 11" fill="none" stroke="#20231f" stroke-width="7" stroke-linecap="round"/>
+</svg>

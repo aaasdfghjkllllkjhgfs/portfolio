@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8"><script>try{const savedTheme=localStorage.getItem('mahmoud-portfolio-theme');if(savedTheme==='dark'||savedTheme==='light')document.documentElement.dataset.theme=savedTheme;}catch{}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fa">
+  <meta name="description" content="مسارات عملية في تطوير الويب والبيانات والذكاء الاصطناعي، مع خطة تعلّم وتقدّم محفوظة.">
+  <title>مَسار — تعلّم بخطوات واضحة</title>
+  <link rel="icon" href="asset-logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="asset-common.css"><link rel="stylesheet" href="project-masar-style.css"><link rel="stylesheet" href="asset-project-shell.css">
+  <script src="asset-common.js" defer></script><script src="project-masar-app.js" defer></script>
+</head>
+<body class="landing-project">
+  <a class="skip-link body-5" href="#top">انتقل إلى المحتوى</a>
+<header class="nav project-nav">
+  <a class="nav-brand body-4" href="index.html#projects" aria-label="العودة إلى مشاريع محمود هشام">
+    <img src="asset-logo.png" alt="شعار MHL" width="32" height="32">
+    <span>مَسار</span>
+  </a>
+  <a class="button button-secondary button-sm" href="index.html#projects">كل المشاريع <span aria-hidden="true">↗</span></a>
+  
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="تفعيل الوضع الداكن" aria-pressed="false" title="تفعيل الوضع الداكن"><svg class="icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 15.6A8.7 8.7 0 0 1 8.4 3.8 8.9 8.9 0 1 0 20.2 15.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+</header>
+  <main id="top">
+    <section class="hero"><div class="wrap hero-grid">
+      <div class="hero-copy"><p class="eyebrow"><span></span> التعلّم اللي بيكمّل معاك</p><h1>خطوة واضحة.<br><em>مهارة حقيقية.</em></h1><p class="hero-lead">اختار مسار يناسبك، اتعلم الأساس، وطبّق بإيدك. كل درس يقربك من نتيجة تقدر تشرحها وتعرضها.</p><div class="hero-actions"><a class="button button-dark" href="#catalog">اكتشف المسارات <span aria-hidden="true">←</span></a><a class="text-link" href="#myPlan">تابع خطتك</a></div><div class="hero-proof"><div><strong>٣</strong><span>مجالات أساسية</span></div><i></i><div><strong>١٨</strong><span>درس تطبيقي</span></div><i></i><div><strong>من الصفر</strong><span>لأول مشروع</span></div></div></div>
+      <div class="hero-visual" aria-label="مسار تعلّم من الفكرة إلى التطبيق"><div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div><div class="route-line"></div><div class="route-node node-one"><span>01</span><b>افهم</b></div><div class="route-node node-two"><span>02</span><b>جرّب</b></div><div class="route-node node-three"><span>03</span><b>ابنِ</b></div><div class="visual-note"><small>مسار الويب</small><strong>من أول سطر<br>لأول صفحة.</strong><span>خطوة بخطوة، من غير استعجال.</span></div><div class="visual-mark" aria-hidden="true">م</div></div>
+    </div></section>
+    <section class="plan-section section" id="myPlan"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">مكانك من الرحلة</p><h2>خطتي التعليمية</h2></div><p id="planSummary">المسار اللي تختاره هتلاقيه هنا.</p></div>
+      <div class="learning-list" id="learningList" aria-live="polite"></div>
+    </div></section>
+    <section class="catalog section" id="catalog"><div class="wrap">
+      <div class="section-heading catalog-heading"><div><p class="eyebrow">المكتبة</p><h2>اختار المجال اللي يشدّك</h2><p>محتوى متدرّج يجمع بين الفهم والتطبيق والمشروع.</p></div><span class="catalog-count" id="resultCount" aria-live="polite"></span></div>
+      <div class="catalog-tools"><label class="search-box"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.7"/><path d="m13 13 4 4"/></svg><span class="visually-hidden">ابحث في المسارات</span><input id="courseSearch" type="search" placeholder="ابحث عن ويب، بيانات، أو ذكاء اصطناعي" autocomplete="off"></label><div class="filters" role="group" aria-label="تصفية حسب المجال"><button class="filter active" type="button" data-category="all" aria-pressed="true">الكل</button><button class="filter" type="button" data-category="web" aria-pressed="false">تطوير الويب</button><button class="filter" type="button" data-category="data" aria-pressed="false">البيانات</button><button class="filter" type="button" data-category="ai" aria-pressed="false">ذكاء اصطناعي</button></div></div>
+      <div class="course-grid" id="courseGrid"></div><p class="empty-state" id="emptyState" hidden>مفيش مسارات مطابقة. جرّب كلمة تانية أو اختار مجال مختلف.</p>
+    </div></section>
+    <section class="about section" id="about"><div class="wrap about-panel"><div><p class="eyebrow">طريقة مسار</p><h2>تعلّم حاجة،<br><em>واستخدمها فورًا.</em></h2></div><div><p>كل مسار بيقسم المجال لخطوات صغيرة: فكرة واضحة، تجربة قصيرة، وبعدها تطبيق يلمّ اللي اتعلمته في شغل واحد.</p><div class="about-steps"><span><b>01</b> دروس مركّزة</span><span><b>02</b> تدريب عملي</span><span><b>03</b> تقدّم محفوظ</span></div></div></div></section>
+  </main>
+  <footer class="footer">
+  <div class="container footer-inner">
+    <a class="footer-brand body-4" href="index.html#projects"><img src="asset-logo.png" alt="" width="32" height="32"><span>محمود هشام</span></a>
+    <a class="body-5" href="index.html#projects">كل المشاريع <span aria-hidden="true">↗</span></a>
+    <span class="copy caption-2">مَسار</span>
+  </div>
+</footer>
+  <dialog class="course-dialog" id="courseDialog" aria-labelledby="dialogTitle"><form method="dialog"><button class="dialog-close" aria-label="إغلاق التفاصيل">×</button></form><div class="dialog-content" id="dialogContent"></div></dialog>
+</body>
+</html>
+

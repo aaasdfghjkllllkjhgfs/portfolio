@@ -1,0 +1,47 @@
+/* Shared portfolio frame for interactive project pages */
+body {
+  min-height: 100vh;
+  padding-top: 68px;
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--font);
+}
+body.landing-project { padding-top: 0; }
+.nav.project-nav { max-width: calc(100% - 28px); }
+.project-nav .nav-brand { gap: var(--s-75); }
+.project-nav .nav-brand img { width: 32px; height: 32px; border-radius: var(--r-full); object-fit: cover; }
+.project-nav .nav-brand span { font-size: 1rem; font-weight: 600; white-space: nowrap; }
+.project-nav .button { white-space: nowrap; }
+.project-nav .today-label { color: var(--muted); white-space: nowrap; }
+.topbar, .site-header { display: none !important; }
+.panel, .summary-card, .product-card, .cart-panel, .sales-overview article,
+.board-column, .task-card, .planner, .overview article,
+.learning-card, .course-card, .plan-empty {
+  border-color: var(--line);
+  color: var(--text);
+}
+.panel, .summary-card, .product-card, .cart-panel, .sales-overview article,
+.task-card, .overview article, .learning-card, .course-card, .plan-empty {
+  background-color: var(--surface);
+}
+.board-column { background-color: var(--surface-2); }
+input, select, textarea {
+  color: var(--text);
+  background-color: var(--surface);
+  border-color: var(--line);
+}
+.page-shell em, .welcome h1 em, .page-intro h1 em { color: var(--accent-text); }
+.button-dark, .primary-button, .add-button, .add-product, .checkout-button {
+  border-color: var(--accent);
+  color: var(--on-accent);
+  background: var(--accent);
+}
+@media (max-width: 600px) {
+  body { padding-top: 68px; }
+  .project-nav { gap: var(--s-75); }
+  .project-nav .nav-brand span { font-size: .9rem; }
+  .project-nav .button-sm { padding-inline: var(--s-75); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
